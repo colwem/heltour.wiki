@@ -9,3 +9,21 @@ Run `fab createdb` but look at the errors and then just run those commands manua
 
 You need to install redis for cacheops and celery to work.
 
+----
+
+Getting login to work in development
+
+1. Create a lichess account to send mail from
+
+2. Create a file called `lichess.conf` which contains
+```
+username
+password
+```
+3. Add a `localhost:8000` to your Sites table
+4. Add these lines to your `heltour/local/<hostname>.py` file
+```
+LICHESS_CREDS_FILE_PATH = 'path/to/lichess.conf'
+LINK_PROTOCOL = 'http'
+SITE_ID = 2
+```
