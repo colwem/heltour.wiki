@@ -25,5 +25,5 @@ password
 ```
 LICHESS_CREDS_FILE_PATH = 'path/to/lichess.conf'
 LINK_PROTOCOL = 'http'
-SITE_ID = 2
+SITE_ID = <ID of localhost:8000 in your Sites table>
 ```
