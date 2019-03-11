@@ -23,7 +23,7 @@ password
 3. Add a `localhost:8000` to your Sites table
 4. Add these lines to your `heltour/local/<hostname>.py` file
 ```
-LICHESS_CREDS_FILE_PATH = 'path/to/lichess.conf'
+LICHESS_CREDS_FILE_PATH = 'path/to/lichess.conf' # Must be absolute path
 LINK_PROTOCOL = 'http'
 SITE_ID = <ID of localhost:8000 in your Sites table>
 ```
