@@ -40,4 +40,7 @@ EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
 ### Celery
 
 Run the live_wsgi server for api stuff to work.
-Run `celery -A heltour worker -B -f ~/heltour/celery.log -c 4 --loglevel=DEBUG -Ofair`
+```
+export HELTOUR_ENV="api_worker"
+celery -A heltour worker -B -f ~/heltour/celery.log -c 4 --loglevel=DEBUG -Ofair
+```
