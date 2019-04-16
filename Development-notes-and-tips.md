@@ -45,6 +45,7 @@ export HELTOUR_ENV="api_worker"
 celery -A heltour worker -B -f ~/heltour/celery.log -c 4 --loglevel=DEBUG -Ofair
 ```
 celery has trouble working in vagrant.  
+
 ---
 ### Slack
 
