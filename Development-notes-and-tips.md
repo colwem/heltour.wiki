@@ -44,3 +44,16 @@ Run the live_wsgi server for api stuff to work.
 export HELTOUR_ENV="api_worker"
 celery -A heltour worker -B -f ~/heltour/celery.log -c 4 --loglevel=DEBUG -Ofair
 ```
+celery has trouble working in vagrant.  
+---
+### Slack
+
+You need to create two development slacks. A main slack and an admin slack. 
+
+#### Main slack
+
+Model this after the lichess4545 slack. Create relevant channels. Create a bot integration. To create the bot integration you can click on chesster in lichess4545 then click settings.  At that page change the slack you are using in the upper right to your development slack.  Then add an integration and copy the settings (default should work).  You then use the key in chesster.
+
+#### Admin slack
+
+In the admin slack you need to create a bot integration and a webhook.  Create these the same way using the "click on chesster" technique.  Create two channels in this slack. #logging and #message-forwarding. Your webhook must point to #message-forwarding.
