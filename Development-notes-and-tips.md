@@ -47,8 +47,7 @@ celery -A heltour worker -B -f ~/heltour/celery.log -c 4 --loglevel=DEBUG -Ofair
 celery has trouble working in vagrant.  Tips found here: https://github.com/pydanny/cookiecutter-django/issues/1793
 
 Command to use: 
-`celery -A heltour worker -f celery.log --loglevel=DEBUG -Ofair --scheduler django_celery_beat.schedulers:Databa
-seScheduler`
+`celery -A heltour worker -B -f celery.log --loglevel=DEBUG -Ofair --scheduler django_celery_beat.schedulers:DatabaseScheduler`
 
 ---
 ### Slack
