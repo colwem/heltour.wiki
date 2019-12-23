@@ -69,4 +69,7 @@ backup and restore a db.
 # dump
 pg_dump -U heltour_lichess4545 heltour_lichess4545 > dump.sql
 # restore
+dropdb heltour_lichess4545
+createdb -U heltour_lichess4545 heltour_lichess4545
 psql -U heltour_lichess4545 -d heltour_lichess4545 dump.sql
+```
