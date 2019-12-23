@@ -62,9 +62,11 @@ Model this after the lichess4545 slack. Create relevant channels. Create a bot i
 
 In the admin slack you need to create a bot integration and a webhook.  Create these the same way using the "click on chesster" technique.  Create two channels in this slack. #logging and #message-forwarding. Your webhook must point to #message-forwarding.
 
-#### Database
+----
 
-backup and restore a db.  
+### Database
+
+#### backup and restore a db.  
 ```
 # dump
 pg_dump -U heltour_lichess4545 heltour_lichess4545 > dump.sql
